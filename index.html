@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Happy 7th Mensiversary</title>
+<title>Rika&Ikhmal</title>
 <meta name="claude:search" content="A 7th-mensiversary surprise website in an elegant dark style: deep maroon background with rose-pink accents, large film-poster serif type, thin lines and a little grain. A minimal lock screen with a round keypad, then a home page of illustrated menu cards: a heart-catching mini game, a photo album carousel, a song playlist with Spotify players, and a letter in an envelope. Feels like an anniversary gift app.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -548,7 +548,7 @@ button,a,.mn,.ph,.mk{touch-action:manipulation}
 
 <section id="lock">
   <div class="tk">
-    <p class="t ui">Made by love · Kaitlyn</p>
+    <p class="t ui">Made by love · Rika</p>
     <div class="orn"><i></i><b>♥︎</b><i></i></div>
     <h1 class="ltt">Our Universe</h1>
     <p class="ui lsub">enter the password to open</p>
@@ -556,7 +556,7 @@ button,a,.mn,.ph,.mk{touch-action:manipulation}
     <div class="kp" id="kp"></div>
     <p id="err" class="ui"></p>
     <button class="hb ui" id="hb">Show hint</button>
-    <p id="hint" class="hidden ui">Hint: the day and month we got together <span class="hr">♥︎</span></p>
+    <p id="hint" class="hidden ui">Hint: tanggal dan bulan kita pacaran woi, ga inget? lu gue hajar <span class="hr"></span></p>
   </div>
 </section>
 <main class="sky">
@@ -589,12 +589,12 @@ button,a,.mn,.ph,.mk{touch-action:manipulation}
 
 <section class="sh" id="letter"><div class="hd"><span class="ui">Letter</span><button class="x g ui" aria-label="Close">✕</button></div>
   <div class="in lt"><div class="evl" id="evl"><div class="ev" id="ev"><div class="pp sc">For you</div><i class="fr"></i><i class="fl"></i><span class="hr">♥︎</span></div><p class="ui" style="color:var(--mut);font-size:.9rem">tap the envelope to open</p></div><div class="lc hidden" id="lc"><div class="seal">♥︎</div>
-    <p class="hl sc rv">Happy 7th Mensiversary, sayang.</p>
-    <p class="rv">Thank you for all the beautiful memories we have shared. Thank you for being a part of my life and my everyday days. Thank you for understanding me, even when I'm sometimes difficult to understand. Thank you for being the reason I can still feel happy when my days aren't going well. Thank you for continuing to choose to stay by my side every single day. I'm grateful for everything about you.</p>
-    <p class="rv">Thank you for everything we've been through, for every bit of warmth, happiness, silliness, and laughter you bring, even the simplest little things about you that always mean so much to me.</p>
-    <p class="rv">I also want to apologize to you because I sometimes like to tease you, or for the things I've said that might have made you sad or hurt your feelings, whether I realized it or not. I'm sorry for the times when I'm difficult to understand, and I'm also sorry if any of my actions have ever disappointed you. But I will keep trying to become a better person for you.</p>
-    <p class="rv">Seven months together haven't been an easy journey for us. There have been times when we've faced difficult moments, misunderstandings, and differences in opinions, but despite everything, we're still here. We're still holding on to each other, and we still have the chance to fix the things we've been through. Thank you for being patient with me and for not giving up on our relationship.</p>
-    <p class="rv">Once again, happy 7th mensiversary to us. I don't want us to be together only when things are going well. I also want to stay with you when things aren't okay, when we're struggling to understand each other, and when there are so many things we need to work on. Because to me, loving you isn't just about going through beautiful days together, but also about being willing to make things better when times get difficult. I want us to learn, understand, and grow together without ever losing the reason why we chose each other in the first place.</p>
+    <p class="hl sc rv">hi ikhmal.</p>
+    <p class="rv">i just wanna say sorry for everything. Maaf ya kalau aku sering bikin kamu kesel, capek, atau bahkan bikin mood kamu jadi jelek. I know sometimes dealing with me isn't easy, and i'm sorry if i make things harder for you when all i ever want is to make you happy.</p>
+    <p class="rv">aku mungkin nggak selalu bisa nunjukin perasaan aku dengan cara yang benar, tapi please know that i love you more than you could ever imagine. Aku sayang kamu lebih dari yang kamu tahu, more than my words could ever explain.</p>
+    <p class="rv">sometimes i mess things up, sometimes aku terlalu egois atau nggak sadar kalau sikap aku bikin kamu cape. But trust me, i never want to be the reason you feel tired. I really do appreciate you, your patience, your love, and everything you do for me.</p>
+    <p class="rv">I'm so grateful to have someone like you in my life. Thank you for staying, for loving me, and for being you. I'm sorry for the times i made you feel otherwise. I love you so much, and i hope you never forget how special you are to me.</p>
+    <p class="rv">i love you, more than you know. always. ❤️</p>
     <div class="seal rv" style="margin:30px auto 0">♥︎</div></div>
   </div></section>
 
@@ -628,7 +628,7 @@ function press(k){if(k==='')return;if(k==='⌫')code=code.slice(0,-1);else if(co
 function check(){
   if(code===PASS){$('#lock').classList.add('up');setTimeout(function(){$('#lock').classList.add('hidden');intro()},900)}
   else{var d=$('#dots');d.classList.remove('shake');void d.offsetWidth;d.classList.add('shake');
-    $('#err').textContent='Wrong password, try again 🥺';code='';dots.forEach(function(x){x.classList.remove('f')})}
+    $('#err').textContent='Wrong password!';code='';dots.forEach(function(x){x.classList.remove('f')})}
 }
 $('#hb').onclick=function(){$('#hint').classList.remove('hidden')};
 
